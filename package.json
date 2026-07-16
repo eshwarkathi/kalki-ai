@@ -1,0 +1,10 @@
+{
+  "name": "kalki-ai",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11",
+  "scripts": {
+    "dev": "echo \"Run apps individually\"",
+    "build": "echo \"Build workspace\""
+  }
+}
